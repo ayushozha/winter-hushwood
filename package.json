@@ -1,0 +1,17 @@
+{
+  "name": "winter-hushwood",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Something is counting the lights in your Christmas cabin. You have three nights to keep it outside.",
+  "homepage": "https://winterlabs.srv1165436.hstgr.cloud/hushwood/",
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node --test projects/hushwood/rules.test.mjs",
+    "start": "python -m http.server 8090 --bind 127.0.0.1 --directory dist",
+    "e2e": "python test/flows.py hushwood"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
